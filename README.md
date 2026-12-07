@@ -1,33 +1,24 @@
-# Selam! Ben Sinem Kent 👋
+### Merhaba, ben Sinem 👋
 
-Yapay Zeka ve Veri Mühendisliği öğrencisiyim. Teknolojinin, verinin ve tasarımın kesişim kümelerinde üretmeyi; yapay zekayı pratik ve estetik çözümlere dönüştürmeyi seviyorum. Şu sıralar görüntü işleme, yapay zeka destekli projeler ve teknik içerik üretimi üzerine yoğunlaşıyorum.
-
----
-
-### 🚀 Nelerle İlgileniyorum?
-* **Yapay Zeka & Görüntü İşleme:** OpenCV ve Python kullanarak gerçek zamanlı el takibi, jest tanıma ve video manipülasyonu üzerinde çalışıyorum.
+Ankara Üniversitesi **Yapay Zeka ve Veri Mühendisliği** 2. sınıf öğrencisiyim. Veri mühendisliği, doğal dil işleme (NLP) ve bilgisayarlı görü alanlarında kendimi geliştiriyorum. Aynı zamanda **YAZGİT** (Ankara Üniversitesi Yapay Zeka ve Görüntü İşleme Topluluğu) bünyesinde sosyal medya koordinatörü olarak aktif görev alıyorum.
 
 ---
 
-### 🛠️ Teknolojiler & Araçlar
-
-| Alan | Kullandığım Teknolojiler |
-| :--- | :--- |
-| **Diller** | Python, C, C++ |
-| **Yapay Zeka & Kütüphaneler** | OpenCV, NumPy, Pandas |
-| **Siber Güvenlik & Diğer** | Temel Ağ Güvenliği, Git, GitHub |
+### 🛠️ Teknik Beceriler
+* **Programlama Dilleri:** Python, C, C++, Java
+* **Veri & Yapay Zeka:** OpenCV, Pandas, Ollama,
+* **Araçlar & Tasarım:** Git, GitHub, VS Code, Eclipse, UI/UX Tasarım, Figma, Canva
 
 ---
 
-### 📈 Üzerinde Çalıştığım Projeler
-* 👁️ **Computer Vision Sandbox:** Görüntü işleme yeteneklerimi test ettiğim, el/yüz takibi içeren mini Python projeleri.
-* 📚 **AI Learning Roadmaps:** Siber güvenlik ve yapay zeka süreçlerinde aldığım notları topluluğa aktardığım kaynaklar.
+### 🚀 Öne Çıkan Projeler & Çalışmalar
+* **TEKNOFEST Yapay Zekâ Dil Ajanları (2026):** Kamu evrak ve yazışma süreçleri için doğal dil işleme ve yapay zeka dil ajanları üzerine ekip projesi.
+* **Yerel RAG & Doküman İşleme Prototipi:** Ollama, LangChain ve Streamlit kullanılarak geliştirilen yerel bilgi getirme (RAG) uygulaması.
+* **Gerçek Zamanlı Bilgisayarlı Görü Prototipleri:** OpenCV, NumPy ve MediaPipe ile yüz algılama, el işareti takibi ve görüntü işleme çalışmaları.
+* **Açık Kaynak Katkısı (`ziglang/zig`):** `std.mem.swap` fonksiyonundaki `noalias` kaynaklı bellek takası hatasının (`#37590`) giderilmesi ve yama (patch) çalışması.
 
 ---
 
-### 📫 Bana Ulaşın!
-* 💼 **LinkedIn:** [linkedin.com/in/sinemkent](https://linkedin.com/in/sinemkent)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sinemkent&show_icons=true&theme=radial" alt="Sinem's GitHub Stats" />
-</p>
+### 📫 İletişim
+* **LinkedIn:** [linkedin.com/in/sinemkent25](https://www.linkedin.com/in/sinemkent25)
+* **Instagram:** [@sinemsdiarry](https://www.instagram.com/sinemsdiarry)
