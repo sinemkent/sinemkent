@@ -1,4 +1,4 @@
-### Merhaba, ben Sinem 👋
+### Merhaba, ben Sinem
 
 Ankara Üniversitesi **Yapay Zeka ve Veri Mühendisliği** 2. sınıf öğrencisiyim. Veri mühendisliği, doğal dil işleme (NLP) ve bilgisayarlı görü alanlarında kendimi geliştiriyorum. Aynı zamanda **YAZGİT** (Ankara Üniversitesi Yapay Zeka ve Görüntü İşleme Topluluğu) bünyesinde sosyal medya koordinatörü olarak aktif görev alıyorum.
 
